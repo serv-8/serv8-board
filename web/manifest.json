@@ -1,0 +1,12 @@
+{
+  "name": "Serv8:Board",
+  "short_name": "Serv8:Board",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#3D7EA6",
+  "theme_color": "#3D7EA6",
+  "description": "Serv8 - the operations board - SLA breach watch, availability targets, capacity forecasts, DR tests",
+  "orientation": "any",
+  "prefer_related_applications": false,
+  "icons": []
+}

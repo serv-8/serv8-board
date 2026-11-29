@@ -1,0 +1,40 @@
+{
+  "vertical": "serv8",
+  "services": [],
+  "apps": [
+    {
+      "slug": "board",
+      "web_dir": "build/web",
+      "listing": {
+        "app_name": "Serv8:Board",
+        "app_slug": "serv8-board",
+        "description": "The operations board: the SLA breach watch with per-ticket probability, availability and continuity targets with RTO/RPO, capacity forecasts with accept/dismiss decisions, and disaster-recovery test results.",
+        "backend_url": "",
+        "supports_dcr": true,
+        "visibility": "public",
+        "status": "published",
+        "auth_mode": "staff",
+        "oauth_defaults": {
+          "grant_types": ["authorization_code", "refresh_token"],
+          "response_types": ["code"],
+          "token_endpoint_auth_method": "none",
+          "scopes": [
+            "openid",
+            "profile",
+            "email",
+            "offline_access",
+            "serv8:ops:sla:read",
+            "serv8:ops:availability:read",
+            "serv8:ops:availability:write",
+            "serv8:ops:availability:test",
+            "serv8:ops:capacity:read",
+            "serv8:ops:capacity:write",
+            "serv8:ops:report:read",
+            "serv8:catalog:item:read"
+          ],
+          "consent_required": false
+        }
+      }
+    }
+  ]
+}
