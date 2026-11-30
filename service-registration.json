@@ -14,6 +14,8 @@
         "visibility": "public",
         "status": "published",
         "auth_mode": "staff",
+        "allow_signup": false,
+        "auth_mode": "staff",
         "oauth_defaults": {
           "grant_types": ["authorization_code", "refresh_token"],
           "response_types": ["code"],
